@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微密圈小马漫漫_微密圈小马漫漫圈内笔记_圈层博主内容观察</title>
+<meta name="description" content="微密圈小马漫漫：围绕圈层博主的日常记录、内容观察与创作笔记，整理微密圈小马漫漫的选题思路、更新节奏与交流方式，为关注圈内动态的读者提供一份清晰的参考。">
+<meta name="keywords" content="微密圈小马漫漫,圈层博主,内容观察,创作笔记,博主日常">
+<meta name="author" content="微密圈小马漫漫">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="微密圈小马漫漫_微密圈小马漫漫圈内笔记_圈层博主内容观察">
+<meta property="og:description" content="微密圈小马漫漫的日常记录、内容观察与创作笔记，整理选题思路与更新节奏。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b64;
+  --brand-2:#3f8c82;
+  --brand-3:#8fc3ba;
+  --accent:#c98a4b;
+  --accent-2:#e6b980;
+  --ink:#1c2a29;
+  --ink-2:#3c4c4a;
+  --muted:#6b7c7a;
+  --line:#dfe8e6;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(28,42,41,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,.95rem + 1.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,.9rem + .6vw,1.25rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:12px;top:12px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,249,248,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,.9rem + .5vw,1.3rem);
+  color:var(--ink);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+  flex:0 0 auto;
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:50%;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-3),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.95rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:hover{background:#fff}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:#fff;color:var(--brand)}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#f3fbf9;
+  background:linear-gradient(135deg,#17433f 0%,#245c56 45%,#2f6b64 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(230,185,128,.28),transparent 46%),
+    radial-gradient(circle at 12% 88%,rgba(143,195,186,.3),transparent 44%);
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;gap:2rem;
+  grid-template-columns:1.05fr .95fr;align-items:center;
+  padding:clamp(2.4rem,4vw,4.2rem) 0 clamp(2.2rem,3.6vw,3.6rem);
+}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{color:#d6ece8;font-size:clamp(1rem,.92rem + .35vw,1.14rem);max-width:38em}
+.hero-badges{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:1.4rem 0 1.8rem}
+.hero-badges li{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.32em .85em;border-radius:999px;font-size:.86rem;color:#e9f7f4;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72em 1.35em;border-radius:999px;border:1px solid transparent;
+  font-size:.96rem;font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#231a10;box-shadow:0 8px 22px rgba(201,138,75,.35)}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);color:#231a10}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf7f5;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.2);transform:rotate(.6deg);
+}
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+  border-radius:var(--radius);overflow:hidden;margin-top:-2.2rem;position:relative;z-index:5;
+  box-shadow:var(--shadow);
+}
+.stats div{background:var(--card);padding:1.1rem .9rem;text-align:center}
+.stats strong{display:block;font-size:clamp(1.15rem,.95rem + .9vw,1.6rem);color:var(--brand)}
+.stats span{font-size:.82rem;color:var(--muted)}
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,4vw,4.4rem) 0}
+.section-head{max-width:62em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#eef5f3}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(28,42,41,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.96rem}
+.card .tag{
+  display:inline-block;font-size:.74rem;padding:.2em .7em;border-radius:999px;
+  background:#e6f1ef;color:var(--brand);margin-bottom:.8rem;font-weight:600;
+}
+/* ---------- intro split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.8em;margin-bottom:.7em;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.75em;height:.75em;border-radius:50%;
+  background:var(--brand-3);box-shadow:0 0 0 4px rgba(143,195,186,.24);
+}
+/* ---------- filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;padding:.65em 2.4em .65em 1em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,100,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4em 1em;border-radius:999px;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.note:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.note .thumb{aspect-ratio:16/10;overflow:hidden;background:#e6efed}
+.note .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.note:hover .thumb img{transform:scale(1.06)}
+.note-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.note-body .meta{font-size:.78rem;color:var(--muted);margin-bottom:.5rem;letter-spacing:.04em}
+.note-body h3{font-size:1.06rem;margin-bottom:.5em}
+.note-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.note-actions{display:flex;gap:.6rem;align-items:center;margin-top:1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35em .85em;
+  font-size:.84rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35em;
+  font-family:inherit;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#f4faf9}
+.icon-btn.liked{background:#fdeceb;border-color:#f0b4ae;color:#b8453a}
+.icon-btn.saved{background:#eef6f4;border-color:var(--brand-3);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+/* ---------- timeline ---------- */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:1.5rem}
+.timeline li{position:relative;margin-bottom:1.7rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.93rem;top:.45em;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #eef5f3;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.timeline h3{font-size:1.02rem;margin:.2em 0 .35em}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+/* ---------- quote ---------- */
+.quote-wrap{
+  background:linear-gradient(120deg,#1e4d48,#2f6b64);color:#eaf7f5;border-radius:22px;
+  padding:clamp(1.8rem,3vw,2.8rem);display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;
+}
+.quote-wrap .mark{font-size:3.2rem;line-height:1;color:var(--accent-2);font-family:Georgia,serif}
+.quote-wrap p{font-size:clamp(1rem,.9rem + .5vw,1.2rem);margin-bottom:.6rem}
+.quote-wrap cite{font-style:normal;font-size:.86rem;color:#a9d3cc}
+/* ---------- faq ---------- */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-3);box-shadow:0 4px 16px rgba(28,42,41,.06)}
+summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 1rem;margin:0;color:var(--ink-2);font-size:.94rem}
+/* ---------- subscribe / footer ---------- */
+.subscribe{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,3vw,2.4rem);
+  box-shadow:var(--shadow);
+}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 180px;padding:.7em 1em;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;color:var(--ink);
+}
+.form-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,100,.15)}
+.form-msg{font-size:.85rem;color:var(--brand);margin-top:.6rem;min-height:1.2em}
+.site-footer{background:#173b37;color:#c7e2dd;padding:clamp(2rem,3.5vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#c7e2dd}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5em;font-size:.9rem}
+.copyright{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;color:#9dbdb8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:clamp(14px,2vw,28px);bottom:clamp(14px,2vw,28px);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,16px);
+  background:var(--ink);color:#eaf7f5;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:.25s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-art{transform:none;order:-1}
+  .notes-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{min-height:58px}
+  .nav-toggle{display:inline-block;margin-left:auto}
+  .nav{flex:1 1 100%;margin-left:0;order:3;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open{max-height:520px}
+  .nav-list{flex-direction:column;gap:.1rem;padding:.4rem 0 .8rem}
+  .nav-list a{padding:.7rem .9rem}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem}
+  .grid-2,.split,.subscribe,.notes-grid,.grid-3{grid-template-columns:1fr}
+  .quote-wrap{grid-template-columns:1fr}
+  .quote-wrap .mark{font-size:2.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.3rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr}
+  .icon-btn{padding:.35em .6em;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"微密圈小马漫漫",
+      "url":"https://www.example.com/",
+      "description":"微密圈小马漫漫：圈层博主的日常记录、内容观察与创作笔记。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"微密圈小马漫漫",
+      "slogan":"记录圈内日常，分享创作心得",
+      "url":"https://www.example.com/",
+      "foundingDate":"2021-06-01"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"微密圈小马漫漫主要记录什么内容？","acceptedAnswer":{"@type":"Answer","text":"以圈内日常记录、选题观察和创作笔记为主，内容包括更新节奏、内容结构拆解与交流方式整理。"}},
+        {"@type":"Question","name":"如何关注微密圈小马漫漫的更新？","acceptedAnswer":{"@type":"Answer","text":"可通过页面底部的订阅入口留下邮箱，或收藏本站页面，后续更新会同步整理在笔记列表中。"}},
+        {"@type":"Question","name":"内容观察笔记多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"通常每周整理一次，重点事件与选题复盘会以专题形式补充。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="微密圈小马漫漫 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>微密圈小马漫漫<small>圈内笔记 · 内容观察</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#about">认识品牌</a></li>
+        <li><a href="#notes">笔记列表</a></li>
+        <li><a href="#rhythm">更新节奏</a></li>
+        <li><a href="#view">观察视角</a></li>
+        <li><a href="#timeline">动态时间线</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅关注</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">微密圈小马漫漫 <em>· 圈内日常的记录者</em></h1>
+        <p class="hero-lead">微密圈小马漫漫是一个围绕圈层博主日常展开的内容品牌。这里记录选题如何诞生、更新如何排布、交流如何发生，把那些藏在碎片里的经验整理成可读、可用的笔记，让关注圈内动态的读者一眼看懂脉络。</p>
+        <ul class="hero-badges">
+          <li>日常记录</li>
+          <li>选题观察</li>
+          <li>创作笔记</li>
+          <li>交流方法</li>
+          <li>节奏复盘</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">浏览笔记列表</a>
+          <a class="btn btn-ghost" href="#about">认识微密圈小马漫漫</a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=70" alt="微密圈小马漫漫的书桌场景，笔记本与咖啡记录着圈内日常与创作灵感" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="微密圈小马漫漫数据概览">
+      <div><strong>128</strong><span>篇原创笔记</span></div>
+      <div><strong>46</strong><span>期选题复盘</span></div>
+      <div><strong>5年</strong><span>持续记录</span></div>
+      <div><strong>3.2万</strong><span>位关注读者</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">微密圈小马漫漫是谁，在做什么</h2>
+        <p>微密圈小马漫漫不是一个只发图片的账号，而是一份长期更新的圈内观察档案。我们把每一次内容发布背后的判断、取舍和调整都写下来，让它成为读者理解圈层博主生态的一把钥匙。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="微密圈小马漫漫在山野间采集素材，记录圈内日常的灵感来源" loading="lazy" width="800" height="600">
+        </figure>
+        <div>
+          <h3>从一条随手记录开始</h3>
+          <p>2021年夏天，微密圈小马漫漫发出了第一条内容观察：一张截图、三行批注，讲清楚一个选题为什么能打动人。此后，记录逐渐变成习惯，也变成了一套稳定的方法。</p>
+          <p>我们相信，圈层内容的价值不只在于被看见的那一刻，更在于它被反复回看时仍然成立的判断。因此，微密圈小马漫漫的每一篇笔记都会交代背景、给出理由，并留下可复用的结论。</p>
+          <ul class="checklist">
+            <li>以第一手观察为主，不做搬运与转述</li>
+            <li>每篇笔记附上判断依据与时间坐标</li>
+            <li>定期回看旧笔记，标注哪些结论需要修正</li>
+            <li>保持克制的表达，把重点留给内容本身</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" class="alt" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Notes</span>
+        <h2 id="notesTitle">微密圈小马漫漫的笔记列表</h2>
+        <p>按主题筛选或直接搜索关键词，查看微密圈小马漫漫近期整理的笔记。点击爱心可以点赞，点击收藏可标记稍后再读，状态会在当前页面即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="noteSearch" class="skip">搜索笔记</label>
+          <input type="search" id="noteSearch" placeholder="搜索标题或关键词，如：选题、更新节奏" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按主题筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="选题" type="button">选题</button>
+          <button class="chip" data-filter="节奏" type="button">节奏</button>
+          <button class="chip" data-filter="交流" type="button">交流</button>
+          <button class="chip" data-filter="复盘" type="button">复盘</button>
+        </div>
+      </div>
+
+      <div class="notes-grid" id="notesGrid">
+        <article class="note" data-tags="选题 复盘">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫整理的选题笔记，桌面摊开纸笔与打印资料" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <span class="card" style="all:unset"><em class="tag" style="font-style:normal">选题</em></span>
+            <div class="meta">2026年11月28日 · 阅读约6分钟</div>
+            <h3>一个好选题的三个判断标准</h3>
+            <p>微密圈小马漫漫在多次选题复盘后总结：能否被一句话说清、是否有明确对象、是否留下讨论空间，这三点决定了内容能不能走远。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-tags="节奏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫的日程本与时间表，用于安排内容更新节奏" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <em class="tag" style="font-style:normal">节奏</em>
+            <div class="meta">2026年11月20日 · 阅读约5分钟</div>
+            <h3>固定更新日为什么比高频更新更重要</h3>
+            <p>比起一周连发十条，把更新日稳定在同一时间段，读者的期待感更容易形成。微密圈小马漫漫用三个月实验，验证了节奏带来的稳定回访。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-tags="交流">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫与读者围坐交流，讨论圈内内容与创作方法" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <em class="tag" style="font-style:normal">交流</em>
+            <div class="meta">2026年11月12日 · 阅读约7分钟</div>
+            <h3>把评论区当成第二次创作</h3>
+            <p>一条高质量的读者提问，往往比原文更有传播力。微密圈小马漫漫会在发布后两小时内逐条回复，把有价值的追问整理进下一篇笔记的框架里。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-tags="复盘 选题">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫复盘会议，桌上摆放数据分析图表与记录本" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <em class="tag" style="font-style:normal">复盘</em>
+            <div class="meta">2026年10月30日 · 阅读约8分钟</div>
+            <h3>一次数据下滑后的完整复盘记录</h3>
+            <p>连续三篇笔记数据回落，微密圈小马漫漫没有急着换风格，而是逐项排查：标题过长、首图信息过载、发布时间错位，最终在第四篇找回曲线。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">112</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-tags="交流 节奏">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫在咖啡馆阅读与写作，记录圈层内容观察" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <em class="tag" style="font-style:normal">交流</em>
+            <div class="meta">2026年10月18日 · 阅读约6分钟</div>
+            <h3>私信里最常被问到的四件事</h3>
+            <p>关于内容方向、更新频率、素材来源和隐私边界，微密圈小马漫漫把高频私信整理成四问四答，也借此明确了账号的边界感。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="note" data-tags="复盘">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=70" alt="微密圈小马漫漫的年度记录本，标注着每个季度的内容变化" loading="lazy" width="700" height="440"></div>
+          <div class="note-body">
+            <em class="tag" style="font-style:normal">复盘</em>
+            <div class="meta">2026年10月6日 · 阅读约9分钟</div>
+            <h3>季度回看：哪些旧结论需要修正</h3>
+            <p>半年前认为“长文更受欢迎”，数据却给出了相反答案。微密圈小马漫漫逐条标注需要修正的判断，并说明修正背后的原因，而不是简单删掉。</p>
+            <div class="note-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">151</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="notesEmpty" class="empty" hidden>没有找到匹配的笔记，换个关键词试试，或把筛选切回“全部”。</p>
+    </div>
+  </section>
+
+  <!-- RHYTHM -->
+  <section id="rhythm" aria-labelledby="rhythmTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Rhythm</span>
+        <h2 id="rhythmTitle">微密圈小马漫漫的更新节奏与工作方式</h2>
+        <p>稳定的节奏来自清晰的分工。微密圈小马漫漫把一周拆成素材采集、框架搭建、成稿校对和互动回访四个环节，每一步都留出缓冲，避免为了赶时间牺牲判断。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>素材采集</h3>
+          <p>周一到周三随手记录见闻，只记事实、不写结论。微密圈小马漫漫认为，过早下判断会让素材失去本来面貌，保留原始细节是后续写作的底气。</p>
+        </div>
+        <div class="card">
+          <h3>框架搭建</h3>
+          <p>周四把零散素材归类，找出其中重复出现的问题。一个主题若能撑起三个小标题，它就值得写成一篇完整笔记。</p>
+        </div>
+        <div class="card">
+          <h3>成稿校对</h3>
+          <p>周五成稿后放一夜再读，重点检查表达是否克制、事实是否准确、有没有替读者下过头的结论。</p>
+        </div>
+        <div class="card">
+          <h3>发布与回访</h3>
+          <p>周末发布并留意前两小时的反馈，把读者的追问汇总成下一轮的选题线索，形成闭环。</p>
+        </div>
+        <div class="card">
+          <h3>留白时间</h3>
+          <p>每周固定留出一天不产出。微密圈小马漫漫的多数灵感，恰恰来自这段不刻意寻找的时间。</p>
+        </div>
+        <div class="card">
+          <h3>季度回看</h3>
+          <p>每季度末重读旧笔记，标注过时判断并补充说明，让整个档案保持可追溯、可修正。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW -->
+  <section id="view" class="alt" aria-labelledby="viewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Perspective</span>
+        <h2 id="viewTitle">观察视角：微密圈小马漫漫如何看待圈层内容</h2>
+      </div>
+      <div class="split">
+        <div>
+          <h3>圈层不是围墙，而是坐标系</h3>
+          <p>很多人把圈层理解成一道门槛，微密圈小马漫漫更愿意把它看作坐标系：它标定了一群人的位置、兴趣和语言习惯，让内容有了参照，也让交流有了起点。</p>
+          <p>在这个坐标系里，最稀缺的不是信息量，而是分寸感。知道什么该说、什么该留白、什么时候停下来听，这些判断很难被量化，却决定了一个账号能不能被长期信任。</p>
+          <h3>克制，是最难维持的美德</h3>
+          <p>热度来的时候，加更、追话题、放大情绪都很容易。微密圈小马漫漫选择在热闹处慢半拍，先确认事实，再决定要不要写。慢下来的那几天，往往才是判断最清晰的时候。</p>
+          <h3>把方法交给读者</h3>
+          <p>我们愿意公开自己的流程、失误和修正记录。一套能被复制的方法，比一次偶然的爆款更有价值，也更符合微密圈小马漫漫建立这份档案的初衷。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="微密圈小马漫漫的工作角落，窗边绿植与笔记本构成安静的观察空间" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section aria-label="微密圈小马漫漫的话">
+    <div class="wrap">
+      <div class="quote-wrap">
+        <div class="mark" aria-hidden="true">“</div>
+        <div>
+          <p>记录的意义不在于证明我做了什么，而在于很多年以后回头看，仍能明白当时为什么那样选择。微密圈小马漫漫愿意做那个把理由写下来的人。</p>
+          <cite>—— 微密圈小马漫漫 · 内容手记</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timelineTitle">微密圈小马漫漫动态时间线</h2>
+        <p>几条关键节点，勾勒出这份内容档案的生长路径。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>发布《一个好选题的三个判断标准》</h3>
+          <p>这篇笔记把此前零散的选题经验收拢成三条可操作的判断，也成为微密圈小马漫漫笔记列表中被收藏最多的一篇。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-15">2026年9月15日</time>
+          <h3>完成第三季度内容复盘</h3>
+          <p>逐条核对上半年结论，修正其中五处判断，并在文末附上新一季的更新计划。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-08">2026年6月8日</time>
+          <h3>开启“读者四问”互动栏目</h3>
+          <p>把高频私信整理成公开答疑，微密圈小马漫漫由此明确了与读者沟通的基本节奏。</p>
+        </li>
+        <li>
+          <time datetime="2025-12-20">2025年12月20日</time>
+          <h3>更新全年笔记索引</h3>
+          <p>为全部笔记补上主题标签与时间坐标，便于读者按需检索与回看。</p>
+        </li>
+        <li>
+          <time datetime="2025-04-02">2025年4月2日</time>
+          <h3>确立“慢半拍”原则</h3>
+          <p>在热点密集期选择延后发布，先核实再表达，这成为微密圈小马漫漫延续至今的工作准则。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于微密圈小马漫漫的常见问答</h2>
+        <p>把读者问得最多的问题放在这里，点击展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>微密圈小马漫漫主要记录什么内容？</summary>
+          <p>以圈内日常记录、选题观察和创作笔记为主，内容涵盖更新节奏安排、内容结构拆解、交流方式整理以及阶段复盘。每篇笔记都会交代背景与判断依据，方便读者回看时有据可循。</p>
+        </details>
+        <details>
+          <summary>笔记多久更新一次，有没有固定时间？</summary>
+          <p>通常每周整理一篇，重点事件与选题复盘会以专题形式补充。更新一般集中在周末，遇到需要核实的素材会主动延后，而不是为了赶进度提前发布。</p>
+        </details>
+        <details>
+          <summary>如何关注或订阅微密圈小马漫漫的更新？</summary>
+          <p>可以在页面底部的订阅区域留下邮箱，也可以收藏本站页面。后续笔记会持续整理在笔记列表中，并附带主题筛选，方便按兴趣查看。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞和收藏会被记录吗？</summary>
+          <p>点赞与收藏只在当前页面即时反馈状态，用于标记阅读中的临时选择。刷新页面后状态会重置，不会保存个人数据，也不会用于任何统计用途。</p>
+        </details>
+        <details>
+          <summary>可以向微密圈小马漫漫提交选题建议吗？</summary>
+          <p>欢迎在订阅区域附言，或在交流中直接提出。被采纳的建议会在笔记中注明来源方向，但会隐去具体个人信息，以保护提交者隐私。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-size:.78rem;letter-spacing:.18em;font-weight:700">Subscribe</span>
+          <h2 id="joinTitle">订阅微密圈小马漫漫的更新提醒</h2>
+          <p>留下邮箱，新笔记整理完成后会收到一封简短的提醒。我们只发送内容更新相关信息，不做无关推送，随时可以取消。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <div class="form-row">
+            <input type="email" id="subEmail" name="email" placeholder="你的邮箱地址" autocomplete="email">
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </div>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>微密圈小马漫漫</h3>
+        <p style="color:#a9cdc7;font-size:.92rem">一份持续更新的圈内观察档案。记录选题如何诞生、节奏如何安排、交流如何发生，把经验整理成可读的笔记。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">认识品牌</a></li>
+          <li><a href="#notes">笔记列表</a></li>
+          <li><a href="#rhythm">更新节奏</a></li>
+          <li><a href="#view">观察视角</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#timeline">动态时间线</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅关注</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 微密圈小马漫漫 · 圈内笔记与内容观察</span>
+      <span>本站部分图片来自第三方图库，仅用于内容展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 提示 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 笔记筛选与搜索 */
+  var grid = document.getElementById('notesGrid');
+  var notes = Array.prototype.slice.call(grid.querySelectorAll('.note'));
+  var emptyHint = document.getElementById('notesEmpty');
+  var searchInput = document.getElementById('noteSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    notes.forEach(function(note){
+      var tags = (note.getAttribute('data-tags') || '');
+      var text = (note.textContent || '').toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchText = !q || text.indexOf(q) > -1;
+      var visible = matchTag && matchText;
+      note.hidden = !visible;
+      if(visible) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 / 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? num + 1 : Math.max(num - 1, 0);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      if(liked) showToast('已为这篇笔记点赞');
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+      subMsg.style.color = '#b8453a';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，后续新笔记会发送到 ' + val;
+    subMsg.style.color = '';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注微密圈小马漫漫');
+  });
+
+  /* 回顶按钮 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 500);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + id){
+              a.setAttribute('aria-current','true');
+            } else {
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
